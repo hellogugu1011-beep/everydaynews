@@ -4,62 +4,62 @@
     "ok": true,
     "count": 20,
     "message": "ok",
-    "checked_at": "2026-12-15T17:19:26.282708+00:00"
+    "checked_at": "2026-12-16T10:26:50.952053+00:00"
   },
   {
     "source_id": "anthropic_news",
     "ok": true,
     "count": 20,
     "message": "ok",
-    "checked_at": "2026-12-15T17:19:26.533157+00:00"
+    "checked_at": "2026-12-16T10:26:51.221096+00:00"
   },
   {
     "source_id": "deepmind_blog",
     "ok": true,
     "count": 0,
     "message": "ok",
-    "checked_at": "2026-12-15T17:19:26.826794+00:00"
+    "checked_at": "2026-12-16T10:26:51.389194+00:00"
   },
   {
     "source_id": "nhc",
     "ok": false,
     "count": 0,
     "message": "HTTP Error 412: Precondition Failed",
-    "checked_at": "2026-12-15T17:19:28.148086+00:00"
+    "checked_at": "2026-12-16T10:26:53.122628+00:00"
   },
   {
     "source_id": "nmpa",
     "ok": false,
     "count": 0,
     "message": "HTTP Error 412: Precondition Failed",
-    "checked_at": "2026-12-15T17:19:29.258592+00:00"
+    "checked_at": "2026-12-16T10:26:54.349552+00:00"
   },
   {
     "source_id": "nhsa",
-    "ok": false,
+    "ok": true,
     "count": 0,
-    "message": "The read operation timed out",
-    "checked_at": "2026-12-15T17:19:55.228914+00:00"
+    "message": "ok",
+    "checked_at": "2026-12-16T10:27:01.182950+00:00"
   },
   {
     "source_id": "waic",
     "ok": true,
     "count": 1,
     "message": "ok",
-    "checked_at": "2026-12-15T17:19:57.765145+00:00"
+    "checked_at": "2026-12-16T10:27:03.544681+00:00"
   },
   {
     "source_id": "infoq_conferences",
     "ok": true,
     "count": 0,
     "message": "ok",
-    "checked_at": "2026-12-15T17:19:58.938076+00:00"
+    "checked_at": "2026-12-16T10:27:05.014766+00:00"
   },
   {
     "source_id": "medlive_meetings",
     "ok": false,
     "count": 0,
     "message": "HTTP Error 404: Not Found",
-    "checked_at": "2026-12-15T17:19:59.912932+00:00"
+    "checked_at": "2026-12-16T10:27:07.155779+00:00"
   }
 ]
